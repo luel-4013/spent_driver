@@ -1,45 +1,45 @@
-# Edge Password Recovery Tool
+# Expense Manager
 
-**Please use this for educational purposes only.**
+A simple, cross-platform expense tracking application written in Python.  
+The database is stored locally as a file, so no external servers or setup are needed.
 
-## Compatibility
-- Works with **v10 encryption format** (Microsoft Edge Chromium and other Chromium-based browsers)
-- **Tested on**: Microsoft Edge Version 144.0.3719.115 (Official build) (64-bit)
-- Updates for newer formats (v20+) will be available as solutions are discovered
+## Features
 
-## Background
-This tool was created for users who lost access to their saved passwords after restoring their PC to an older state without proper backups. It recovers passwords from a backed-up Edge `User Data` folder from `C:\Users\[USERNAME]\AppData\Local\Microsoft\Edge`.
+- Track income and expenses
+- View and filter transactions by date
+- Cross-platform (Windows, macOS, Linux)
+- Local file-based database (no cloud or internet required)
 
-## ⚠️ Requirements & Limitations
+## Requirements
 
-### **MUST match original system:**
-- Same Windows user account (same SID)
-- Same user password
-- Same machine (not recommended for different machines)
+- Python 3.8 or higher
+- No external packages (uses only the standard library)
 
-### **AVOID these scenarios:**
-- Logging in as a different user
-- Copying to a fresh Windows installation
-- Using downgraded browser versions
+## Installation
 
-### **Browser preparation:**
-- **Close Edge completely** (including background processes and WebView2)
-- Use **exact same profile folder** (Default → Default, Profile 1 → Profile 1)
+1. Clone the repository:
+   ```bash
+   git clone https://github.com/luel-4013/spent_driver.git
+   cd spent_driver
+   ```
 
-## Installation Path
-C:\Users[USERNAME]\AppData\Local\Microsoft\Edge\User Data
-
-
-**Default profile**: `User Data\Default\Login Data`
+2. Run the app:
+   ```bash
+   spent_driver.py
+   ```
 
 ## Usage
-1. Backup your Edge `User Data` folder
-2. Make sure you have pointed to the correct path and run the script
- 
-## Disclaimer
-**This tool works for Chromium-based browsers** (Microsoft Edge, Google Chrome, etc.). Dedicated to those who "messed up" their backups. Use responsibly on your own data only. Unauthorized use on other systems may violate laws and privacy regulations.
 
----
+- Launch the app with `python spent_driverpy`.
+- Follow the on‑screen menu to add, view, or delete expenses.
+- Data is automatically saved to a local database file (e.g., `spent.db`).
 
-**Status: v10 format only | Contributions welcome for newer formats**
+## Database
 
+- The app creates and uses a local database file (for example `spent.db`).
+- The file is stored in the same directory as the script.
+- No configuration or setup is required; the file is created automatically on first run.
+
+## License
+
+This project is licensed under the MIT License.
